@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "notes": {
+      "command": "npx",
+      "args": ["-y", "@example/notes-server@latest"],
+      "env": { "NOTES_API_KEY": "not-a-real-key" }
+    },
+    "files": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "--privileged", "example/files-server"]
+    },
+    "remote": { "url": "http://mcp.example.com/mcp" }
+  }
+}
